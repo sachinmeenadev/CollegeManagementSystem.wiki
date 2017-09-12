@@ -58,11 +58,18 @@
 		->studentAcademicDiplomaBoard
 		->studentAcademicDiplomaMedium
 		->studentAcademicDiplomaInstituteName
-		->studentAcademicCollegeAgg
-		->studentAcademicCollegeBackCount
-		->studentAcademicCollegeBackSubject
 		->studentAcademicHobbies
 		
+	*studentCollegeAcademics
+		->studentCollegeAcademicsId
+                ->studentCollegeAcademicsStudentId
+		->studentCollegeAcademicsSemester
+                ->studentCollegeAcademicsPercentage
+		->studentCollegeAcademicsBackCount
+                ->studentCollegeAcademicsBackSubjectCode
+		->studentCollegeAcademicsCreateAt
+                ->studentCollegeAcademicsUpdatedAt
+
 	*collegeBranches
 		->collegeBranchId
 		->collegeBranchName
